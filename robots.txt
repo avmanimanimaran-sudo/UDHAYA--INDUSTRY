@@ -1,0 +1,34 @@
+# Udhaya Industries SEO Robot Rules
+# Allow all search engines to crawl all pages
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /about.html
+Allow: /services.html
+Allow: /products.html
+Allow: /contact.html
+Allow: /style.css
+Allow: /script.js
+
+# Disallow sensitive or duplicate content
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /*.pdf$
+
+# Crawl delay to prevent server overload
+Crawl-delay: 1
+
+# Specify sitemap location for faster indexing
+Sitemap: https://udhayaindustries.com/sitemap.xml
+
+# Google specific directives
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bing specific directives
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
